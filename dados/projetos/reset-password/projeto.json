@@ -1,0 +1,17 @@
+{
+  "id": "reset-password",
+  "nome": "Reset Password (migrado)",
+  "descricao": "Projeto criado pela migração da versão de um só projeto (repositório simulado da Issue #184).",
+  "pasta_codigo": "auth",
+  "pasta_testes": "tests",
+  "pasta_docs": "docs",
+  "caminhos_sensiveis": [
+    "config/*"
+  ],
+  "areas_criticas": [
+    "auth/*"
+  ],
+  "origem": "migração de dados/repo_principal",
+  "criado_por": "migracao",
+  "criado_em": "2026-12-02T14:09:07"
+}

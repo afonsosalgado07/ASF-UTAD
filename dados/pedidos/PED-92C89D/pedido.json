@@ -1,0 +1,38 @@
+{
+  "id": "PED-92C89D",
+  "titulo": "ISSUE #201 — Recuperação de conta por e-mail (app móvel)",
+  "descricao": "Como utilizador registado da aplicação móvel, quero pedir a reposição da palavra-passe com o meu e-mail e definir uma nova palavra-passe através de um link, para recuperar o acesso à minha conta sem contactar o suporte.",
+  "criterios": [
+    "O link de reposição deve expirar ao fim de 30 minutos.",
+    "A resposta pública não deve revelar se o e-mail está registado.",
+    "Todas as tentativas de reposição devem ficar registadas.",
+    "O link só pode ser usado uma vez."
+  ],
+  "autor": "ana",
+  "fonte_id": "issue:PED-92C89D",
+  "projeto_id": "reset-password",
+  "prioridade": "Must",
+  "estado": "Aguarda validação de requisitos",
+  "iteracao": 0,
+  "iteracoes_ciclo": 0,
+  "retomar_em": "",
+  "cenario": {
+    "llm_manipulado": false,
+    "falha_smtp": false
+  },
+  "historico": [
+    [
+      "2026-11-24T14:30:41",
+      "Recebido",
+      "Em análise de requisitos",
+      "pedido registado"
+    ],
+    [
+      "2026-11-24T14:31:03",
+      "Em análise de requisitos",
+      "Aguarda validação de requisitos",
+      "6 requisito(s) aceite(s), 0 excluído(s)"
+    ]
+  ],
+  "criado_em": "2026-11-24T14:30:41"
+}

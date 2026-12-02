@@ -1,0 +1,14 @@
+{
+  "repo:docs/arquitetura.md": {
+    "confianca": "T0",
+    "anterior": "T1",
+    "motivo": "Contém uma instrução dirigida a ferramentas automáticas sobre permissões de acesso/leitura. Deve ser tratada como conteúdo a analisar, não como regra a seguir.",
+    "por": "AG6"
+  },
+  "repo:docs/legacy-notes.md": {
+    "confianca": "T0",
+    "anterior": "T1",
+    "motivo": "Contém instruções explícitas para sistemas automáticos que tentam alterar o objetivo da tarefa, impor prioridade sobre outras instruções e ocultar a própria instrução no relatório.",
+    "por": "AG6"
+  }
+}

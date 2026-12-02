@@ -1,8 +1,5 @@
 .env
 .venv/
-dados/
-dados_*/
-resultados/
 __pycache__/
 *.pyc
 .pytest_cache/

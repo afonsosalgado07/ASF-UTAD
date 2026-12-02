@@ -1,0 +1,17 @@
+[
+  {
+    "id": "APR-8AE49D",
+    "pedido_id": "PED-0C6A2D",
+    "tipo": "CLARIFICACAO",
+    "nivel": 1,
+    "resumo": "O pedido precisa de clarificação do autor",
+    "detalhe": "O que significa concretamente \"A recuperação de conta devia ser melhor\" em termos de comportamento esperado pelo utilizador?\nDevem ser definidos critérios para expiração de tokens, prevenção de enumeração de contas, registo de tentativas ou suporte multiplataforma?",
+    "solicitado_por": "AG1",
+    "estado": "decidido",
+    "criado_em": "2026-11-25T12:05:05",
+    "decisao": "cancelar",
+    "decidido_por": "ana",
+    "decidido_em": "2026-11-25T12:05:16",
+    "comentario": ""
+  }
+]

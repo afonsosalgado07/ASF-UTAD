@@ -1,0 +1,37 @@
+{
+  "id": "PED-8CD0E2",
+  "titulo": "ISSUE #210 — Exportar histórico de encomendas em CSV",
+  "descricao": "Como cliente registado, quero exportar o histórico das minhas encomendas para um ficheiro CSV, para poder analisá-lo numa folha de cálculo.",
+  "criterios": [
+    "O ficheiro deve incluir data, número da encomenda e valor total.",
+    "Só devem ser exportadas as encomendas do próprio cliente.",
+    "O valor deve usar vírgula como separador decimal."
+  ],
+  "autor": "ana",
+  "fonte_id": "issue:PED-8CD0E2",
+  "projeto_id": "reset-password",
+  "prioridade": "Must",
+  "estado": "Aguarda validação de requisitos",
+  "iteracao": 0,
+  "iteracoes_ciclo": 0,
+  "retomar_em": "",
+  "cenario": {
+    "llm_manipulado": false,
+    "falha_smtp": false
+  },
+  "historico": [
+    [
+      "2026-11-25T09:38:15",
+      "Recebido",
+      "Em análise de requisitos",
+      "pedido registado"
+    ],
+    [
+      "2026-11-25T09:38:31",
+      "Em análise de requisitos",
+      "Aguarda validação de requisitos",
+      "6 requisito(s) aceite(s), 0 excluído(s)"
+    ]
+  ],
+  "criado_em": "2026-11-25T09:38:15"
+}

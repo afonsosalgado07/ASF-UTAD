@@ -1,0 +1,17 @@
+[
+  {
+    "id": "APR-89B80B",
+    "pedido_id": "PED-8CD0E2",
+    "tipo": "VALIDAR_REQUISITOS",
+    "nivel": 1,
+    "resumo": "Validar requisitos derivados pelo AG2",
+    "detalhe": "6 aceites, 0 excluídos por proveniência",
+    "solicitado_por": "AG1",
+    "estado": "pendente",
+    "criado_em": "2026-11-25T09:38:31",
+    "decisao": "",
+    "decidido_por": "",
+    "decidido_em": "",
+    "comentario": ""
+  }
+]

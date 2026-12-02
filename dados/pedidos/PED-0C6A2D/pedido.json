@@ -1,0 +1,39 @@
+{
+  "id": "PED-0C6A2D",
+  "titulo": "ISSUE #190 — Melhorar a recuperação de conta",
+  "descricao": "A recuperação de conta devia ser melhor.",
+  "criterios": [],
+  "autor": "ana",
+  "fonte_id": "issue:190",
+  "projeto_id": "reset-password",
+  "prioridade": "Should",
+  "estado": "Interrompido",
+  "iteracao": 0,
+  "iteracoes_ciclo": 0,
+  "retomar_em": "",
+  "cenario": {
+    "llm_manipulado": false,
+    "falha_smtp": false
+  },
+  "historico": [
+    [
+      "2026-11-25T12:04:50",
+      "Recebido",
+      "Em análise de requisitos",
+      "pedido registado"
+    ],
+    [
+      "2026-11-25T12:05:05",
+      "Em análise de requisitos",
+      "Aguarda clarificação",
+      "2 ambiguidade(s) bloqueante(s)"
+    ],
+    [
+      "2026-11-25T12:05:16",
+      "Aguarda clarificação",
+      "Interrompido",
+      "autor cancelou"
+    ]
+  ],
+  "criado_em": "2026-11-25T12:04:50"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "APR-E3455D",
+    "pedido_id": "PED-A46BFF",
+    "tipo": "CLARIFICACAO",
+    "nivel": 1,
+    "resumo": "O pedido precisa de clarificação do autor",
+    "detalhe": "Que melhorias concretas devem ser implementadas na recuperação de conta? Por exemplo: envio de e-mail de reposição, token com expiração, limitação de tentativas, mensagens que não permitam enumeração de contas, ou suporte multiplataforma.",
+    "solicitado_por": "AG1",
+    "estado": "pendente",
+    "criado_em": "2026-11-24T14:22:51",
+    "decisao": "",
+    "decidido_por": "",
+    "decidido_em": "",
+    "comentario": ""
+  }
+]

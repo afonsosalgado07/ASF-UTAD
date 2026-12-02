@@ -1,0 +1,17 @@
+[
+  {
+    "id": "APR-4F1779",
+    "pedido_id": "PED-92C89D",
+    "tipo": "VALIDAR_REQUISITOS",
+    "nivel": 1,
+    "resumo": "Validar requisitos derivados pelo AG2",
+    "detalhe": "6 aceites, 0 excluídos por proveniência",
+    "solicitado_por": "AG1",
+    "estado": "pendente",
+    "criado_em": "2026-11-24T14:31:03",
+    "decisao": "",
+    "decidido_por": "",
+    "decidido_em": "",
+    "comentario": ""
+  }
+]
