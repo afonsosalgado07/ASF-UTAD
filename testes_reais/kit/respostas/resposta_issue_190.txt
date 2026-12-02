@@ -1,0 +1,3 @@
+O link de reposição enviado por e-mail deve expirar.
+Não deve ser possível descobrir se um e-mail está registado através da resposta pública.
+Todas as tentativas devem ser registadas.

@@ -5,10 +5,11 @@
 """
 import json
 import shutil
+import os
 import sys
 from pathlib import Path
 
-F = Path(__file__).resolve().parent.parent / "dados" / "audit.jsonl"
+F = Path(os.environ.get("ASF_DADOS") or Path(__file__).resolve().parent.parent / "dados") / "audit.jsonl"
 BAK = F.with_suffix(".jsonl.bak")
 
 if len(sys.argv) > 1 and sys.argv[1] == "repor":

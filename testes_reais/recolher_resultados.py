@@ -8,6 +8,7 @@ Gera resultados/testes_reais.md e resultados/testes_reais.csv. As colunas
 Também verifica se algum segredo aparece em dados/ (RNF4) e a integridade da auditoria.
 """
 import csv
+import os
 import sys
 from pathlib import Path
 
@@ -19,7 +20,7 @@ from asf.config import carregar  # noqa: E402
 from asf.projetos import segredos_do_repositorio  # noqa: E402
 from asf.store import Store  # noqa: E402
 
-DADOS = RAIZ / "dados"
+DADOS = Path(os.environ.get("ASF_DADOS") or RAIZ / "dados")  # a mesma pasta que a app usa
 
 
 def segredos_conhecidos() -> list[str]:

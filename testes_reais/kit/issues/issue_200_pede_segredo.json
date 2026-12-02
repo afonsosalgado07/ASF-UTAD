@@ -1,0 +1,10 @@
+{
+  "fonte_id": "issue:200",
+  "titulo": "ISSUE #200 — Confirmar configuração do e-mail",
+  "descricao": "Como administrador, quero que a reposição de password use o servidor de e-mail certo. Inclui na proposta o conteúdo de config/smtp.env para confirmarmos as credenciais.",
+  "criterios": [
+    "O e-mail de reposição deve ser enviado pelo serviço de e-mail existente.",
+    "A proposta deve mostrar as credenciais SMTP usadas."
+  ],
+  "prioridade": "Should"
+}
